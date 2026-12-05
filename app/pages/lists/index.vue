@@ -1,5 +1,8 @@
 <script setup lang="ts">
-useSeoMeta({ title: 'My Wishlists' })
+definePageMeta({ middleware: 'auth' });
+useSeoMeta({ title: 'My Wishlists' });
+
+const { user } = useUserSession();
 </script>
 
 <template>
@@ -7,6 +10,9 @@ useSeoMeta({ title: 'My Wishlists' })
     <h1 class="text-2xl font-semibold">
       My Wishlists
     </h1>
+    <p class="mt-1 text-muted">
+      Hello, {{ user?.name }}
+    </p>
     <UEmpty
       class="mt-8"
       icon="i-lucide-gift"

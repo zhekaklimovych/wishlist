@@ -1,5 +1,5 @@
 <script setup lang="ts">
-useHead({ titleTemplate: title => (title ? `${title} - Wishlist` : 'Wishlist') })
+useHead({ titleTemplate: title => (title ? `${title} - Wishlist` : 'Wishlist') });
 </script>
 
 <template>
