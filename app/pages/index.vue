@@ -4,7 +4,7 @@ const { loggedIn } = useUserSession();
 const links = computed(() => [
   loggedIn.value
     ? { label: 'My Wishlists', to: '/lists', icon: 'i-lucide-list' }
-    : { label: 'Login via GitHub', to: 'auth/github', icon: 'simple-icons-github' },
+    : { label: 'Login via GitHub', to: '/auth/github', external: true, icon: 'i-simple-icons-github' },
 ]);
 </script>
 
