@@ -16,7 +16,7 @@ async function logout() {
       >
         <UIcon
           name="i-lucide-gift"
-          class="4size-6 text-primary"
+          class="size-6 text-primary"
         />
         Wishlist
       </NuxtLink>
